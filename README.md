@@ -11,7 +11,7 @@ A conditional GAN synthesizes bumps, dents and scratches inside given masks on r
 ## Installation
 
 ```bash
-git clone https://github.com/Yernar01/GAN-Based-Defect-Synthesis-on-Real-Vehicle-Surfaces-Using-3D-Renderings-for-Industrial-Inspection.git
+git clone https://github.com/Yernar01/defect-synthesis-gan.git
 cd defect-synthesis-gan
 pip install -r requirements.txt
 ```
