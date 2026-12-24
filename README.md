@@ -1,0 +1,1 @@
+# GAN-Based-Defect-Synthesis-on-Real-Vehicle-Surfaces-Using-3D-Renderings-for-Industrial-Inspection
