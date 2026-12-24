@@ -22,7 +22,7 @@ Tested with Python 3.14, PyTorch 2.12 and CUDA 13.2 on a single NVIDIA RTX 5070 
 
 - **Rendered defects (SpecuRend):** 15,000 rendered 256 × 256 patches with pixel-level masks (5,000 each with bumps, dents and scratches): https://doi.org/10.5281/zenodo.25555161
 - **Trained generator:** Download [defect_gan_G_step030000.pt](https://github.com/Yernar01/defect-synthesis-gan/releases/download/v1.0/defect_gan_G_step030000.pt)
-and place it in `checkpoints/`.
+  and place it in `checkpoints/`.
 - **Generated dataset:** ZENODO_LINK
 
 The real vehicle surface images used in the paper cannot be shared because of a confidentiality agreement with the manufacturer. To train the GAN or to generate data, use your own defect-free surface images as backgrounds.
